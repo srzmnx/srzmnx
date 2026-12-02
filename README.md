@@ -1,4 +1,6 @@
-<h1 align="center"></h1>
-<h3 align="center">this is my github profile</h3>
-<p align="left"> 
-<p align="left">
+![](https://komarev.com/ghpvc/?username=srzmnx)
+I'm just a student making little things I like
+
+[![GitHub Streak](https://streak-stats.demolab.com/?user=srzmnx)](https://git.io/streak-stats)
+
+I'm no developer
